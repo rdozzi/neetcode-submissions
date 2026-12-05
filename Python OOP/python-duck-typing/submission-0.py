@@ -1,0 +1,27 @@
+class SpiderMan:
+    def attack(self) -> str:
+        return "Web Shooter!"
+    
+    def defend(self) -> str:
+        return "Spider Sense!"
+
+# TODO: Create the BlackWidow class with attack() and defend() methods
+# TODO: Create the battle_sequence() function
+class BlackWidow:
+    def attack(self) -> None:
+        return "Widow's Bite!"
+
+    def defend(self) -> None:
+        return "Acrobatic Dodge!"
+
+def battle_sequence(hero):
+    print(hero.attack())
+    print(hero.defend())
+
+
+# Don't modify the code below
+spider_man = SpiderMan()
+black_widow = BlackWidow()
+
+battle_sequence(spider_man)
+battle_sequence(black_widow)
